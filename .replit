@@ -1,0 +1,5 @@
+run = "npm install --registry=https://registry.npmjs.org && npm start"
+entrypoint = "server.js"
+
+[nix]
+channel = "stable-24_05"
